@@ -1,0 +1,4 @@
+date,sku,quantity,unit_price,promotion,store
+2026-01-01,FMCG-001,96,15,0,main
+2026-01-01,FMCG-005,110,10,0,main
+2026-01-02,FMCG-001,102,13.5,1,main

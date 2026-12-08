@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demand Forecasting & Inventory Optimization - Demo</title>
+<link rel="stylesheet" href="/static/styles.css">
+<script src="/static/vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="logo">DI</span><div><strong>Demand &amp; Inventory</strong><small>Demo prototype</small></div></div>
+    <nav id="nav">
+      <a href="#dashboard" data-page="dashboard">Dashboard</a>
+      <a href="#products" data-page="products">Products</a>
+      <a href="#suppliers" data-page="suppliers">Suppliers</a>
+      <a href="#sales" data-page="sales">Sales</a>
+      <a href="#purchases" data-page="purchases">Purchase Orders</a>
+      <a href="#inventory" data-page="inventory">Inventory</a>
+      <a href="#forecast" data-page="forecast">Demand Forecast</a>
+      <a href="#recommendations" data-page="recommendations">Reorder Recommendations</a>
+      <a href="#analytics" data-page="analytics">Analytics &amp; Reports</a>
+      <a href="#import" data-page="import">Data Import</a>
+      <a href="#settings" data-page="settings">Settings</a>
+    </nav>
+    <div class="sidebar-foot">Single-user local prototype.<br>All figures come from <strong>synthetic demo data</strong>.</div>
+  </aside>
+  <main>
+    <header class="topbar"><h1 id="page-title">Dashboard</h1><span class="badge demo">Demo data</span><a class="link" href="/docs" target="_blank">API docs</a></header>
+    <div id="toast" class="toast" hidden></div>
+    <section id="view" class="view"><div class="empty">Loading...</div></section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
