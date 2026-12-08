@@ -24,8 +24,8 @@ it is a **single-user local prototype**, and every number in it is **demo data**
 ## Quick start
 
 ```bash
-git clone https://github.com/Aditya-tech805/demand-inventory-optimizer.git
-cd demand-inventory-optimizer
+git clone https://github.com/rajtanishk74/Demand-Forecast-Inventory-Management.git
+cd Demand-Forecast-Inventory-Management
 pip install -r backend/requirements.txt
 
 python scripts/seed_demo_data.py --reset   # 16 products, 4 suppliers, 15 months of daily demo sales
