@@ -43,6 +43,21 @@ cd backend && pytest -q
 
 Reset the demo at any time with `python scripts/seed_demo_data.py --reset`.
 
+## Deploy on Render (free tier)
+
+The repository includes a [render.yaml](render.yaml) blueprint, so the demo can be put online without
+any code changes:
+
+1. Sign in at https://render.com and connect your GitHub account.
+2. Click **New +** -> **Blueprint**, choose this repository and click **Apply**.
+3. Wait for the build (about 5 minutes: it installs dependencies, seeds the demo data, trains the models
+   and generates the forecasts, see `scripts/render_build.sh`), then open the `onrender.com` URL.
+
+Free-tier behaviour to expect: the service sleeps after 15 minutes without traffic and takes up to a
+minute to wake; the disk is not persistent, so sales, purchases and settings entered in the live demo
+are reset to the seeded state on every deploy or restart. That is fine for a demo; for real use attach
+a managed PostgreSQL database and set `DATABASE_URL`.
+
 ## Demo-data model comparison
 
 `train_models.py` output on the seeded data (last 28 days of every product held out, never shuffled):
